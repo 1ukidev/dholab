@@ -1,0 +1,44 @@
+# Python and uv
+.venv/
+venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.pyc.*
+
+# Builds and packaging
+/build/
+/dist/
+*.egg-info/
+
+# Tests, coverage and static analysis
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+/coverage.xml
+/htmlcov/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+!.env.template
+*.log
+
+# Captures saved in the project root with the default filename
+/DHOLab-????????-??????.csv
+/DHOLab-????????-??????.png
+
+# Editor and operating system files
+.idea/
+.vscode/*.local.json
+*.user
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
